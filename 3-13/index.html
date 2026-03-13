@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0f1226; /* Deep dark background */
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            background: #1b1f3a; /* Lighter navy card background */
+            padding: 50px;
+            border-radius: 24px;
+            width: 400px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #a78bfa; /* Light purple heading */
+            font-size: 42px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        p {
+            color: #94a3b8; /* Muted slate text */
+            font-size: 16px;
+            margin-bottom: 32px;
+        }
+
+        input {
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            outline: none;
+            background: #2a2f55; /* Darker input box */
+            color: white;
+            font-size: 16px;
+            margin-bottom: 24px;
+            box-sizing: border-box; /* Prevents input from overflowing */
+        }
+
+        input::placeholder {
+            color: #64748b;
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            border: none;
+            background: linear-gradient(90deg, #6366f1, #8b5cf6); /* Purple/Indigo gradient */
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        button:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Welcome</h1>
+    <p>Please enter your name to receive a greeting.</p>
+
+    <form action="process.php" method="POST">
+        <input type="text" name="username" placeholder="Enter your name" required>
+        <button type="submit">Get Greeting</button>
+    </form>
+</div>
+
+</body>
+</html>
